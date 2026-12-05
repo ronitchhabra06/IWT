@@ -1,0 +1,25 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Introduction to Web Technologies (26CSE0106)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Abhishek Khanna
+
+--------------------------------------------------------------------------------
+Experiment No.: 13
+File Name     : Practical_13.html
+--------------------------------------------------------------------------------
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Relevant Details:
+- Technology Used : HTML5 / CSS3 / Bootstrap 5 (as applicable)
+- Execution       : Open Practical_13.html in any modern web browser (Chrome/Edge/Firefox).
+- Status          : Completed and verified with output screenshot in the root PDF file.
+================================================================================
