@@ -1,0 +1,25 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Introduction to Web Technologies (26CSE0106)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Abhishek Khanna
+
+--------------------------------------------------------------------------------
+Experiment No.: 4
+File Name     : Practical_4.html
+--------------------------------------------------------------------------------
+
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Relevant Details:
+- Technology Used : HTML5 / CSS3 / Bootstrap 5 (as applicable)
+- Execution       : Open Practical_4.html in any modern web browser (Chrome/Edge/Firefox).
+- Status          : Completed and verified with output screenshot in the root PDF file.
+================================================================================

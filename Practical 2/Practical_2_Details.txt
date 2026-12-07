@@ -1,0 +1,25 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Introduction to Web Technologies (26CSE0106)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Abhishek Khanna
+
+--------------------------------------------------------------------------------
+Experiment No.: 2
+File Name     : Practical_2.html
+--------------------------------------------------------------------------------
+
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Relevant Details:
+- Technology Used : HTML5 / CSS3 / Bootstrap 5 (as applicable)
+- Execution       : Open Practical_2.html in any modern web browser (Chrome/Edge/Firefox).
+- Status          : Completed and verified with output screenshot in the root PDF file.
+================================================================================
